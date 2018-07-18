@@ -17,7 +17,7 @@ Proceed and be **bold**.
 
 ### Introduction
 
-
+Although the UCSC Genome Browser hosts the data it shows in a DB, the description of this data (and the way it is presented) can be found in a so called `trackDb` -- a folder full of text files that  
 
 ### Setting up your work environment
 
